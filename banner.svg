@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="240" viewBox="0 0 1000 240" role="img" aria-label="Claire Boon. I build full-stack web apps, machine learning models and 3D worlds.">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#101828"/>
+      <stop offset="0.55" stop-color="#1b1f3b"/>
+      <stop offset="1" stop-color="#2a1f45"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7dd3fc"/>
+      <stop offset="1" stop-color="#c4b5fd"/>
+    </linearGradient>
+    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7dd3fc" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#7dd3fc" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="c1"><rect x="62" y="128" height="40" width="0"><animate attributeName="width" values="0;290;290;0;0" keyTimes="0;0.1;0.29;0.33;1" dur="12s" begin="0s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="c2"><rect x="62" y="128" height="40" width="0"><animate attributeName="width" values="0;345;345;0;0" keyTimes="0;0.1;0.29;0.33;1" dur="12s" begin="4s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="c3"><rect x="62" y="128" height="40" width="0"><animate attributeName="width" values="0;330;330;0;0" keyTimes="0;0.1;0.29;0.33;1" dur="12s" begin="8s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="card"><rect width="1000" height="240" rx="18"/></clipPath>
+  </defs>
+  <style>
+    .name { font: 700 52px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #f8fafc; letter-spacing: -0.5px; }
+    .mono { font: 500 22px ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
+    .dim { fill: #94a3b8; }
+    .typed { fill: #e2e8f0; }
+    .small { font: 500 14px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #64748b; }
+    .bob { animation: bob 5s ease-in-out infinite; transform-origin: 790px 120px; }
+    @keyframes bob { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
+    .tw { animation: tw 3s ease-in-out infinite; }
+    .tw2 { animation: tw 3s ease-in-out 1s infinite; }
+    .tw3 { animation: tw 3s ease-in-out 2s infinite; }
+    @keyframes tw { 0%,100% { opacity: 0.25; } 50% { opacity: 1; } }
+    .draw { stroke-dasharray: 520; stroke-dashoffset: 520; animation: draw 6s ease-out infinite; }
+    @keyframes draw { 0% { stroke-dashoffset: 520; } 45%,85% { stroke-dashoffset: 0; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+    .blink { animation: blink 1s steps(1) infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) { .bob, .tw, .tw2, .tw3, .draw, .blink { animation: none; } .draw { stroke-dashoffset: 0; } }
+  </style>
+
+  <g clip-path="url(#card)">
+    <rect width="1000" height="240" fill="url(#bg)"/>
+
+    <!-- stars -->
+    <g fill="#e0e7ff">
+      <circle class="tw" cx="640" cy="40" r="1.6"/>
+      <circle class="tw2" cx="700" cy="70" r="1.2"/>
+      <circle class="tw3" cx="905" cy="38" r="1.8"/>
+      <circle class="tw" cx="955" cy="96" r="1.2"/>
+      <circle class="tw2" cx="860" cy="58" r="1.1"/>
+      <circle class="tw3" cx="590" cy="88" r="1.2"/>
+      <circle class="tw2" cx="470" cy="30" r="1.1"/>
+    </g>
+
+    <!-- chart line, a nod to Settle -->
+    <polyline class="draw" points="540,200 575,188 605,195 635,170 665,178 695,150 725,160 755,132 790,140 830,112 870,122 920,96 960,104" fill="none" stroke="url(#line)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.55"/>
+
+    <!-- floating island, a nod to Kindred -->
+    <g class="bob">
+      <ellipse cx="790" cy="200" rx="70" ry="6" fill="url(#sea)"/>
+      <polygon points="728,128 852,128 820,150 800,176 780,170 758,150" fill="#7c5a43"/>
+      <polygon points="758,150 780,170 800,176 790,152" fill="#5f4433"/>
+      <polygon points="720,128 790,112 860,128 790,138" fill="#6ee7b7"/>
+      <polygon points="720,128 790,138 860,128 852,134 790,144 728,134" fill="#34d399"/>
+      <!-- tree -->
+      <rect x="760" y="98" width="5" height="22" fill="#7c5a43"/>
+      <polygon points="747,104 762,72 778,104" fill="#10b981"/>
+      <polygon points="751,90 762,64 774,90" fill="#34d399"/>
+      <!-- house -->
+      <rect x="800" y="100" width="30" height="22" rx="2" fill="#fde68a"/>
+      <polygon points="795,102 815,84 835,102" fill="#f472b6"/>
+      <rect x="811" y="110" width="8" height="12" fill="#b45309"/>
+      <rect x="803" y="106" width="6" height="6" fill="#7dd3fc"/>
+    </g>
+
+    <!-- text -->
+    <text class="name" x="60" y="100">Claire Boon</text>
+    <text class="mono dim" x="62" y="154">&gt;</text>
+    <g transform="translate(22 0)">
+      <text class="mono typed" x="62" y="154" clip-path="url(#c1)">full-stack web apps</text>
+      <text class="mono typed" x="62" y="154" clip-path="url(#c2)">ML models that hold up</text>
+      <text class="mono typed" x="62" y="154" clip-path="url(#c3)">3D worlds in Blender</text>
+    </g>
+    <text class="small" x="62" y="204">Data Science &amp; Economics @ NTU · Singapore</text>
+  </g>
+</svg>
