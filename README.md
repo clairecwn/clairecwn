@@ -69,7 +69,7 @@ As a data science and AI engineering intern at the Department of Statistics Sing
 
 <img src="https://skillicons.dev/icons?i=py,pytorch,sklearn,js,ts,react,vite,threejs,blender,supabase,postgres,cloudflare,githubactions,git&perline=14" alt="Python, PyTorch, scikit-learn, JavaScript, TypeScript, React, Vite, three.js, Blender, Supabase, PostgreSQL, Cloudflare, GitHub Actions, Git">
 
-## Say hi
+## Say hi!
 
 Always up for talking about a project or teaming up for the next hackathon.
 [clairecwn05@gmail.com](mailto:clairecwn05@gmail.com) · [LinkedIn](https://www.linkedin.com/in/clairewanni/)
