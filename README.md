@@ -55,15 +55,11 @@ Accuracy on 180 unseen questions went from 41% to 100% once I worked out why the
 
 ## Hackathons
 
-| Event | What happened |
-| --- | --- |
-| WIT Beyond Binary 2026 | Where Kindred started. We ran out of time before building much, so I kept going after the deadline. |
-| Intuition v12 | [Predictive Hints](https://github.com/cxthia/Bo-s-Angels), a Chrome extension that guesses which button someone with tremors is reaching for and lets them click it with a number key. |
-| TikTok TechJam 2026 | [Attune](https://github.com/alow023/minions-tiktok), a chat-based shopping assistant. I wrote the semantic search over a 50,000-item catalogue, and our official score went from 0.107 to 0.921. |
-
-## Work
-
-As a data science and AI engineering intern at the Department of Statistics Singapore, I built Python tools that use an LLM to draft quarterly reports on Singapore's external position. Every figure in a draft is checked against the source data, and any draft that fails goes to a fallback generator, which kept narrative accuracy at 98%.
+| Event | Project | What I did |
+| --- | --- | --- |
+| TikTok TechJam 2026 | [Attune](https://github.com/alow023/minions-tiktok) | Built the semantic search over a 50,000-item catalogue for a chat-based shopping assistant. Our official score went from 0.107 to 0.921. |
+| WIT Beyond Binary 2026 | [Kindred](https://github.com/clairecwn/Kindred) | Where it began, as an idea for a cozy 3D life-sim for quieter kids. My team ran out of time, so I kept building it on my own. |
+| Intuition v12 | [Predictive Hints](https://github.com/cxthia/Bo-s-Angels) | A Chrome extension for people with hand tremors. It predicts which button they are reaching for and lets them click it with a number key. |
 
 ## Tools I reach for
 
