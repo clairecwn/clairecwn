@@ -4,7 +4,7 @@
 
 I study Data Science and Economics at NTU in Singapore, and I learn by building. I like owning a project from end to end, from the data and the model underneath to the screen someone ends up using.
 
-My projects tend to outgrow the question that started them. Settle began with one question about how Nvidia's stock reacted to news about Jensen Huang, and it's now a live web app that forecasts the risk after company news for 500+ US stocks. Kindred began as an idea my team ran out of time to build at the WIT Beyond Binary Hackathon. I couldn't let it go, so I kept building it on my own, and it has grown into a 3D game with its own backend, art pipeline and 640+ tests.
+My projects tend to outgrow the question that started them. I wanted to know if company news tells you anything useful about a stock, so Settle started with a simple question: does news change how risky a stock is? Price direction turned out to be close to a coin flip, but risk is something you can forecast, and Settle is now a live web app that does it for 500+ US stocks. Kindred began as an idea my team ran out of time to build at the WIT Beyond Binary Hackathon. I couldn't let it go, so I kept building it on my own, and it has grown into a 3D game with its own backend, art pipeline and 640+ tests.
 
 I usually have the next project half-planned before the current one ships, and hackathons are where I try those ideas quickly with people who think differently from me. Right now I'm working out how Kindred's journal companion can understand someone's feelings with less help from an LLM, using ideas from behavioural economics and cognitive psychology.
 
@@ -28,14 +28,14 @@ A cozy 3D life-sim for quieter kids. Players build their own island, explore a t
 ### [Settle](https://github.com/clairecwn/StockPredictionModel)
 `Python` `LightGBM` `GitHub Actions` `Cloudflare Workers`
 
-Forecasts how much a US stock is likely to swing in the four weeks after company news, and turns that into a buy-or-wait call and a position size. [Try the live app →](https://clairecwn.github.io/StockPredictionModel/)
+Forecasts how much a US stock is likely to swing in the four weeks after company news, and turns that into a buy-or-wait call and a position size. Settle logs its forecasts before the outcome is known, then scores them 20 trading days later, so the results can't be tuned after the fact. [Try the live app →](https://clairecwn.github.io/StockPredictionModel/)
 
 <details>
 <summary>How it's built</summary>
 <br>
 
 - Trained on 317,041 news events across 3,400 US stocks from 2001 to 2025, and tested only on later years the model never saw, with a 120-day gap so no outcome leaks into training.
-- Volatility forecasts beat the standard HAR benchmark in 99% of test months. Price direction came out at 51%, close to a coin flip, which is why Settle forecasts risk.
+- Volatility forecasts beat the standard HAR benchmark in 99% of test months. Price direction came out at 51%.
 - GitHub Actions rebuilds the app before the US market opens and after it closes, and a Cloudflare Worker serves live prices.
 
 </details>
@@ -69,7 +69,7 @@ As a data science and AI engineering intern at the Department of Statistics Sing
 
 <img src="https://skillicons.dev/icons?i=py,pytorch,sklearn,js,ts,react,vite,threejs,blender,supabase,postgres,cloudflare,githubactions,git&perline=14" alt="Python, PyTorch, scikit-learn, JavaScript, TypeScript, React, Vite, three.js, Blender, Supabase, PostgreSQL, Cloudflare, GitHub Actions, Git">
 
-## Say hi!
+## Say hi
 
 Always up for talking about a project or teaming up for the next hackathon.
 [clairecwn05@gmail.com](mailto:clairecwn05@gmail.com) · [LinkedIn](https://www.linkedin.com/in/clairewanni/)
